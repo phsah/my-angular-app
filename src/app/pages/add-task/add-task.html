@@ -1,0 +1,29 @@
+<div class="add-session-container">
+  <h2 class="form-title">➕ Add Study Session</h2>
+
+  <form (ngSubmit)="addTask()" class="session-form">
+    <label>
+      Title
+      <input [(ngModel)]="title" name="title" placeholder="Enter title" required>
+    </label>
+
+    <label>
+      Subject
+      <input [(ngModel)]="subject" name="subject" placeholder="Enter subject" required>
+    </label>
+
+    <label>
+      Hours
+      <input [(ngModel)]="duration" name="duration" type="number" placeholder="Enter hours" required>
+    </label>
+
+    <label>
+      Date
+      <input [(ngModel)]="date" name="date" type="date" required>
+    </label>
+
+    <button type="submit" class="submit-button">💾 Save</button>
+  </form>
+
+  <a routerLink="/" class="back-button">← Back</a>
+</div>

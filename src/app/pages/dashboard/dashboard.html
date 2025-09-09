@@ -1,0 +1,18 @@
+<div class="sessions-container">
+  <h2 class="sessions-title">📚 My Study Sessions</h2>
+
+  <ul class="sessions-list">
+    <li *ngFor="let task of tasks" class="session-item">
+      <div class="session-info">
+        <b class="session-title">{{task.title}}</b>
+        <span class="session-details">{{task.subject}} - {{task.duration}} on {{task.date | date}}</span>
+      </div>
+      <button (click)="deleteTask(task.id)" class="delete-button">✖</button>
+    </li>
+  </ul>
+
+  <div class="sessions-actions">
+    <a routerLink="/add" class="action-button">➕ Add Task</a>
+    <a routerLink="/stats" class="action-button">📊 Stats</a>
+  </div>
+</div>
